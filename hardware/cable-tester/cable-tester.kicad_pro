@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "filename": "cable-tester.kicad_pro",
+    "version": 1
+  },
+  "sheets": [
+    [
+      "cable-tester.kicad_sch",
+      ""
+    ]
+  ],
+  "text_variables": {}
+}

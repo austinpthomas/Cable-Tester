@@ -60,3 +60,5 @@ A PoE sample above `POE_THRESHOLD_V` locks all eight continuity pins as floating
 ## Hardware notes
 
 Put series resistance and clamping on each RJ45 GPIO. Keep the PoE dividers on ADC1 only. The power latch should hold the 3.7 V rail through a regulator, with the button able to power the board before the hold GPIO is asserted. Confirm `POWER_HOLD_ACTIVE_HIGH` and `JACK_ACTIVE_LOW` against the actual latch and jack switch.
+
+The matching PCB is in `hardware/`. It uses the pin map and the 19.0 divider ratio above. See `hardware/README.md` for the power latch, PoE isolation switches, and the current fabrication status.
