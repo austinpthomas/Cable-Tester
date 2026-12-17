@@ -5,3 +5,6 @@
 .vscode/ipch
 .cache
 compile_commands.json
+
+__pycache__/
+*.kicad_prl
