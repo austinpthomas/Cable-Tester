@@ -1,5 +1,7 @@
 # Cable Tester · A1 controller carrier
 
+![Labeled 3D assembly view](assembly.svg)
+
 ![Component side with front copper in orange and rear copper in blue](layout.svg)
 
 Build two identical carriers. Open **Tester.kicad_pcb** directly in KiCad. The drawing is a routing preview. Use [pins.csv](pins.csv) for the complete connection list and drill positions in mm from the upper left. A dash means unused.
